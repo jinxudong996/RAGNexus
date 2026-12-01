@@ -1,0 +1,37 @@
+{
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "embedding_backend": "sentence-transformers",
+  "dimension": 512,
+  "pairs": [
+    {
+      "name": "semantic_similar",
+      "left": "商品有质量问题，退货运费由商家承担",
+      "right": "货物存在瑕疵，寄回快递费由卖方支付",
+      "left_norm": 1.00000006849816,
+      "right_norm": 1.0000000313195778,
+      "cosine": 0.7529843885079848,
+      "dot_product": 0.7529844636691847,
+      "l2_distance": 0.702873582016789
+    },
+    {
+      "name": "opposite_meaning",
+      "left": "定制商品支持七天无理由退货",
+      "right": "定制商品不支持七天无理由退货",
+      "left_norm": 1.0000000650572238,
+      "right_norm": 1.0000000481473943,
+      "cosine": 0.9805757495481185,
+      "dot_product": 0.9805758605538248,
+      "l2_distance": 0.1971002417593477
+    },
+    {
+      "name": "ambiguous_keyword",
+      "left": "苹果手机出现质量问题如何退货",
+      "right": "苹果水果腐烂后如何申请退款",
+      "left_norm": 1.000000026089492,
+      "right_norm": 1.0000000205430282,
+      "cosine": 0.7147126090194135,
+      "dot_product": 0.7147126423482638,
+      "l2_distance": 0.7553640238775697
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[project]
+name = "ragnexus-study"
+version = "0.1.0"
+description = "Shared Python environment for RAGNexus study examples"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "sentence-transformers>=3,<6",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+]
